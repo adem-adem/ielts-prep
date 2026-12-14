@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Capacitor build output (regenerate with `npm run cap:add`)
+android/
+ios/
+
+# Gradle / Android build artifacts
+.gradle/
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+local.properties
+
+# Signing material — NEVER commit these
+*.keystore
+*.jks
+*.p12
+release.keystore
+
+# Deployment staging
+_site/
+
+# Environment / editor
+.env
+.env.local
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*

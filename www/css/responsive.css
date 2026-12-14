@@ -1,0 +1,118 @@
+/* ==========================================================================
+   IELTS PREP — Responsive rules
+   Breakpoints: 1180px / 960px / 720px / 480px
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   <= 1180px — tighten spacing
+   -------------------------------------------------------------------------- */
+@media (max-width: 1180px) {
+  :root { --sidebar-w: 232px; }
+
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* --------------------------------------------------------------------------
+   <= 960px — sidebar becomes an off-canvas drawer
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .only-mobile { display: inline-flex; }
+
+  .sidebar {
+    position: fixed;
+    top: var(--header-h);
+    inset-inline-start: 0;
+    z-index: 50;
+    height: calc(100vh - var(--header-h));
+    width: min(290px, 84vw);
+    flex: none;
+    transform: translateX(-102%);
+    transition: transform 260ms var(--ease);
+    box-shadow: var(--shadow-lg);
+    border-inline-end: 1px solid var(--border);
+  }
+  /* RTL: slide in from the right */
+  [dir="rtl"] .sidebar { transform: translateX(102%); }
+
+  .sidebar.is-open { transform: translateX(0); }
+
+  .main { padding-inline: clamp(14px, 3.4vw, 26px); }
+
+  .hero { flex-direction: column; align-items: flex-start; }
+  .hero-ring { align-self: center; }
+}
+
+/* --------------------------------------------------------------------------
+   <= 720px — single-column grids, compact header
+   -------------------------------------------------------------------------- */
+@media (max-width: 720px) {
+  :root { --header-h: 62px; }
+
+  body { font-size: 15px; }
+
+  .brand-slogan { display: none; }
+  .brand-name { font-size: 0.9rem; }
+
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: minmax(0, 1fr); }
+
+  .view { gap: 16px; }
+
+  .card { padding: 18px; border-radius: var(--radius-sm); }
+
+  .hero { padding: 22px; border-radius: var(--radius-md); gap: 20px; }
+  .hero-actions { width: 100%; }
+  .hero-actions .btn { flex: 1 1 auto; }
+
+  .ring { width: 116px; height: 116px; }
+  .ring-center strong { font-size: 1.3rem; }
+
+  .chart-bars { height: 120px; gap: 6px; }
+
+  .stat-card { padding: 15px; }
+  .stat-value { font-size: 1.2rem; }
+
+  .app-footer { margin-top: 28px; }
+}
+
+/* --------------------------------------------------------------------------
+   <= 480px — very small phones
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .main { padding-inline: 14px; padding-top: 20px; }
+
+  .header-inner { padding-inline: 12px; gap: 10px; }
+
+  .brand-text { display: none; }
+
+  .pill-btn { min-width: 54px; padding-inline: 10px; }
+
+  .btn { padding: 10px 15px; font-size: 0.84rem; }
+
+  .grid-4 { grid-template-columns: minmax(0, 1fr); }
+
+  .chart-label { font-size: 0.62rem; }
+
+  .result-item, .activity-item { padding: 10px 6px; gap: 10px; }
+  .result-icon { width: 32px; height: 32px; }
+
+  .toast-host { inset-inline: 12px; bottom: 12px; }
+  .toast { max-width: none; }
+}
+
+/* --------------------------------------------------------------------------
+   Landscape phones — keep the drawer usable
+   -------------------------------------------------------------------------- */
+@media (max-height: 520px) and (max-width: 960px) {
+  .sidebar { padding-block: 14px; }
+  .nav-item { padding-block: 9px; }
+}
+
+/* --------------------------------------------------------------------------
+   Print
+   -------------------------------------------------------------------------- */
+@media print {
+  .app-header, .sidebar, .sidebar-backdrop, .toast-host { display: none !important; }
+  .main { padding: 0; }
+  .card { box-shadow: none; border-color: #ccc; }
+}

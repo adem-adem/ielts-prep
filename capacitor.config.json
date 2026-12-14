@@ -1,0 +1,8 @@
+{
+  "appId": "com.ieltsprep.app",
+  "appName": "IELTS PREP",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

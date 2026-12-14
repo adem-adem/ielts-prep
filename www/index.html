@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="description" content="IELTS PREP — a free, professional IELTS preparation platform. Your Journey to IELTS Success.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>IELTS PREP — Your Journey to IELTS Success</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/tests.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Screen-reader live region (hidden visually, announced by AT) -->
+  <div class="sr-only" id="a11yAnnouncer" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <button class="icon-btn only-mobile" id="menuBtn" type="button"
+              aria-controls="sidebar" aria-expanded="false"
+              aria-label="Open navigation menu" data-i18n-aria-label="a11y.openMenu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <a class="brand" href="#/dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="34" height="34">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop offset="0" stop-color="#0b1f3a"/>
+                <stop offset="1" stop-color="#1c4c82"/>
+              </linearGradient>
+            </defs>
+            <rect width="32" height="32" rx="9" fill="url(#brandGrad)"/>
+            <path d="M9 17.6l4.4 4.4L23.2 11.6" fill="none" stroke="#22d3ee"
+                  stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-name">IELTS PREP</strong>
+          <small class="brand-slogan" data-i18n="app.slogan">Your Journey to IELTS Success</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button class="pill-btn" id="langBtn" type="button"
+                aria-label="Switch interface language" data-i18n-aria-label="a11y.switchLanguage"
+                title="Switch language">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18"/>
+            <path d="M12 3c2.6 2.6 2.6 15.4 0 18-2.6-2.6-2.6-15.4 0-18z"/>
+          </svg>
+          <span id="langLabel">ع</span>
+        </button>
+
+        <button class="icon-btn" id="themeBtn" type="button"
+                aria-label="Switch between light and dark theme"
+                data-i18n-aria-label="a11y.toggleTheme" title="Theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation" data-i18n-aria-label="a11y.mainNav">
+      <nav class="nav">
+        <p class="nav-section-title" data-i18n="nav.section.learn">Practice</p>
+        <a class="nav-item" href="#/dashboard" data-route="dashboard">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></span>
+          <span class="nav-label" data-i18n="nav.dashboard">Dashboard</span>
+        </a>
+        <a class="nav-item" href="#/listening" data-route="listening">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="14" width="5" height="7" rx="2.2"/><rect x="16.5" y="14" width="5" height="7" rx="2.2"/></svg></span>
+          <span class="nav-label" data-i18n="nav.listening">Listening</span>
+        </a>
+        <a class="nav-item" href="#/reading" data-route="reading">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v18h5.5A2.5 2.5 0 0 0 20 18.5z"/></svg></span>
+          <span class="nav-label" data-i18n="nav.reading">Reading</span>
+        </a>
+        <a class="nav-item" href="#/writing" data-route="writing">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 3.5l4 4L8 20l-5 1 1-5z"/><path d="M14.5 5.5l4 4"/></svg></span>
+          <span class="nav-label" data-i18n="nav.writing">Writing</span>
+        </a>
+        <a class="nav-item" href="#/speaking" data-route="speaking">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0"/><path d="M12 18v3.5"/></svg></span>
+          <span class="nav-label" data-i18n="nav.speaking">Speaking</span>
+        </a>
+        <p class="nav-section-title" data-i18n="nav.section.study">Study &amp; Track</p>
+        <a class="nav-item" href="#/mock" data-route="mock">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="17" rx="2.5"/><path d="M9 3h6v3H9z"/><path d="M8.5 12h7M8.5 16h4.5"/></svg></span>
+          <span class="nav-label" data-i18n="nav.mock">Mock Tests</span>
+        </a>
+        <a class="nav-item" href="#/resources" data-route="resources">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h4v14H4z"/><path d="M10 5h4v14h-4z"/><path d="M16 5.6l3.4 13.4"/></svg></span>
+          <span class="nav-label" data-i18n="nav.resources">Resources</span>
+        </a>
+        <a class="nav-item" href="#/progress" data-route="progress">
+          <span class="nav-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><rect x="5" y="12" width="3.5" height="6" rx="1"/><rect x="10.25" y="8" width="3.5" height="10" rx="1"/><rect x="15.5" y="4.5" width="3.5" height="13.5" rx="1"/></svg></span>
+          <span class="nav-label" data-i18n="nav.progress">Progress</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <p class="sidebar-note" data-i18n="footer.note">
+          A free educational platform for IELTS preparation. All materials are original.
+        </p>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="view" id="view"></div>
+      <footer class="app-footer">
+        <p data-i18n="footer.disclaimer">
+          IELTS PREP is an independent study tool and is not affiliated with, endorsed by,
+          or connected to the IELTS test owners. IELTS is a registered trademark of its respective owners.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast-host" id="toastHost" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./js/storage.js"></script>
+  <script src="./js/a11y.js"></script>
+  <script src="./js/language.js"></script>
+  <script src="./data/questions.js"></script>
+  <script src="./js/tests.js"></script>
+  <script src="./js/app.js"></script>
+
+  <script>
+    /* Register service worker (only on http/https, not file://) */
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () { /* silent */ });
+      });
+    }
+  </script>
+</body>
+</html>
